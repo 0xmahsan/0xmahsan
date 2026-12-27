@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mahsa 🩷
 
-<!--
-**0xmahsan/0xmahsan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crypto & Web3 content creator sharing firsthand takes on products, communities, and the Solana ecosystem.
 
-Here are some ideas to get you started:
+**DREAMER ✦ CREATIVE ✦ POSITIVE**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I explore
+
+- Solana & DeFi
+- Web3 products and communities
+- Onchain culture and the creator economy
+
+## Find me
+
+- X: [@0xmahsan](https://x.com/0xmahsan)
+
+This space will grow with my Web3 journey. ✌️
